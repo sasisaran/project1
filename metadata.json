@@ -1,0 +1,8 @@
+{
+  "name": "ProjectHub - Student Web Project Store",
+  "description": "A premium platform for students to browse and purchase professional web projects, featuring an AI-powered project scout and a master admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
